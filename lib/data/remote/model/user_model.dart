@@ -45,3 +45,19 @@ class UserModel extends User {
     };
   }
 }
+
+// maps data model → domain entity
+/* import 'package:profile_explorer/domain/entities/user.dart'; */
+
+extension UserModelMapper on UserModel {
+  User toEntity() => User(
+    name: name,
+    image: image,
+    age: age,
+    city: city,
+    country: country,
+    nationality: nationality,
+    email: email,
+    isLiked: isLiked,
+  );
+}
