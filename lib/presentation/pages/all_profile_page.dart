@@ -16,6 +16,7 @@ class AllProfilesPage extends StatelessWidget {
           if (state is UserLoading) {
             return Center(
               child: Lottie.asset('assets/loading.json', width: 120),
+              /*  child: CircularProgressIndicator(), */
             );
           } else if (state is UserError) {
             return Center(child: Text(state.message));

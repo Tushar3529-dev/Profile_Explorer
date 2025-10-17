@@ -17,7 +17,7 @@ class UserCard extends StatelessWidget {
           context,
           MaterialPageRoute(
             builder: (_) => BlocProvider.value(
-              value: BlocProvider.of<UserBloc>(context), // ✅ same instance
+              value: BlocProvider.of<UserBloc>(context), //  same instance
               child: DetailPage(user: user),
             ),
           ),
@@ -52,7 +52,7 @@ class UserCard extends StatelessWidget {
 
                   return IconButton(
                     icon: AnimatedSwitcher(
-                      duration: const Duration(milliseconds: 250),
+                      duration: const Duration(milliseconds: 2),
                       transitionBuilder: (child, anim) =>
                           ScaleTransition(scale: anim, child: child),
                       child: Icon(
